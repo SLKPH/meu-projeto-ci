@@ -1,0 +1,19 @@
+    1  curl -O https://raw.githubusercontent.com/nektos/act/master/install.sh
+    2  sudo bash install.sh
+    3  sudo mv ./bin/act /usr/local/bin/act
+    4  act --version
+    5  act -n
+    6  cd
+    7  ls
+    8  cd meu-projeto-ci/
+    9  ls
+   10  mkdir .github
+   11  ls -la
+   12  cd .github
+   13  ls -la
+   14  cd
+   15  cd meu-projeto-ci/
+   16  act  -n
+   17  act -W .github/workflows/02-pipeline-principal.yml -P ubuntu-latest=node:slim
+   18  act -j scan-de-seguranca
+   19  history | tail -n 50 > comandos.txt
